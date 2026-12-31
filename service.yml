@@ -12,8 +12,8 @@ labels:
 
 options:
 - version: '26.3'
-  tag: '26.3.87.14'
-  digest: sha256:ac601bc96f9863640dc0bef86ca4a3ad8cd2610ac6e56fecfcdddd20429c9a27
+  tag: '26.3.88.4'
+  digest: sha256:5a279ccc15d0e372e878bff5ecfc5e196ec7ede4243321d625c6f1f8df78e977
   default: true
 
   eol: '2027-03-26T00:00:00+00:00'
